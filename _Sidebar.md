@@ -1,4 +1,4 @@
-**[Home](Home.md)**
+**[Home](Home)**
 
 **Start**
 - [Getting started](Getting-Started)
