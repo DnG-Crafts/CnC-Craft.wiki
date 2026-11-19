@@ -32,4 +32,3 @@ CncCraft takes you from a drawing to a finished part on your CNC router. You dra
 - [Keyboard shortcuts](Keyboard-Shortcuts.md)
 - [Files and formats](Files-and-Formats.md)
 - [Troubleshooting](Troubleshooting.md)
-
