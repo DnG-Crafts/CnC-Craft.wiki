@@ -1,28 +1,28 @@
 **[Home](Home.md)**
 
 **Start**
-- [Getting started](Getting-Started.md)
-- [The workspace](Workspace.md)
+- [Getting started](Getting-Started)
+- [The workspace](Workspace)
 
 **Design**
-- [Drawing and editing](Drawing-and-Editing.md)
-- [Shape tools and effects](Shape-Tools.md)
-- [Arranging and nesting](Arranging.md)
-- [Shape library and Makers](Art-and-Makers.md)
+- [Drawing and editing](Drawing-and-Editing)
+- [Shape tools and effects](Shape-Tools)
+- [Arranging and nesting](Arranging)
+- [Shape library and Makers](Art-and-Makers)
 
 **Cut**
-- [Stock and setup](Stock-and-Setup.md)
-- [Tool library](Tool-Library.md)
-- [Toolpaths](Toolpaths.md)
-- [V-Carve inlay](V-Carve-Inlay.md)
-- [3D reliefs](3D-Reliefs.md)
-- [Preview and checks](Preview-and-Checks.md)
+- [Stock and setup](Stock-and-Setup)
+- [Tool library](Tool-Library)
+- [Toolpaths](Toolpaths)
+- [V-Carve inlay](V-Carve-Inlay)
+- [3D reliefs](3D-Reliefs)
+- [Preview and checks](Preview-and-Checks)
 
 **Machine**
-- [Machine control](Machine-Control.md)
-- [Machine settings](Machine-Settings.md)
+- [Machine control](Machine-Control)
+- [Machine settings](Machine-Settings)
 
 **Reference**
-- [Keyboard shortcuts](Keyboard-Shortcuts.md)
-- [Files and formats](Files-and-Formats.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Files and formats](Files-and-Formats)
+- [Troubleshooting](Troubleshooting)
