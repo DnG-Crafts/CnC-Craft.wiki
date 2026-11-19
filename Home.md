@@ -7,28 +7,28 @@ CncCraft takes you from a drawing to a finished part on your CNC router. You dra
 ![The finished part in the 3D cut preview](images/preview-3d.png)
 
 ## Start here
-- [Getting started](Getting-Started.md): install, then cut your first part step by step
-- [The workspace](Workspace.md): what every part of the window does
+- [Getting started](Getting-Started): install, then cut your first part step by step
+- [The workspace](Workspace): what every part of the window does
 
 ## Designing
-- [Drawing and editing](Drawing-and-Editing.md): the drawing tools, point editing, the number bar, guides and snapping
-- [Shape tools, effects and Modify](Shape-Tools.md): combining, corners, arrays, live effects and the Modify panel
-- [Arranging and nesting](Arranging.md): alignment, the object list, nesting, tiles and rubber stamps
-- [Shape library and Makers](Art-and-Makers.md): ready-made shapes, boxes, gears, hinges, puzzles, signs and more
+- [Drawing and editing](Drawing-and-Editing): the drawing tools, point editing, the number bar, guides and snapping
+- [Shape tools, effects and Modify](Shape-Tools): combining, corners, arrays, live effects and the Modify panel
+- [Arranging and nesting](Arranging): alignment, the object list, nesting, tiles and rubber stamps
+- [Shape library and Makers](Art-and-Makers): ready-made shapes, boxes, gears, hinges, puzzles, signs and more
 
 ## Cutting
-- [Stock and job setup](Stock-and-Setup.md): material size, origin and display
-- [Tool library](Tool-Library.md): adding bits, the common-bits list, feeds and speeds
-- [Toolpaths](Toolpaths.md): every toolpath type and its settings
-- [V-Carve inlay](V-Carve-Inlay.md): matching pockets and plugs
-- [3D reliefs](3D-Reliefs.md): carving pictures and 3D models
-- [Preview and checks](Preview-and-Checks.md): watching the cut and catching mistakes
+- [Stock and job setup](Stock-and-Setup): material size, origin and display
+- [Tool library](Tool-Library): adding bits, the common-bits list, feeds and speeds
+- [Toolpaths](Toolpaths): every toolpath type and its settings
+- [V-Carve inlay](V-Carve-Inlay): matching pockets and plugs
+- [3D reliefs](3D-Reliefs): carving pictures and 3D models
+- [Preview and checks](Preview-and-Checks): watching the cut and catching mistakes
 
 ## Running the machine
-- [Machine control](Machine-Control.md): connecting, jogging, zeroing, probing, running, resuming
-- [Machine settings](Machine-Settings.md): your machines, G-code style, limits and start/end code
+- [Machine control](Machine-Control): connecting, jogging, zeroing, probing, running, resuming
+- [Machine settings](Machine-Settings): your machines, G-code style, limits and start/end code
 
 ## Reference
-- [Keyboard shortcuts](Keyboard-Shortcuts.md)
-- [Files and formats](Files-and-Formats.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Keyboard shortcuts](Keyboard-Shortcuts)
+- [Files and formats](Files-and-Formats)
+- [Troubleshooting](Troubleshooting)
