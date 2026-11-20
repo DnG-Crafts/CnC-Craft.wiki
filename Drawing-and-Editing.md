@@ -39,7 +39,7 @@ A selected shape shows handles. Which ones appear is set by the number bar's **M
 - **The diamond handles** shear (slant).
 
 ## Exact sizes and positions
-Type numbers into the [number bar](Workspace.md#number-bar). Boxes accept mm or inches, depending on **Setup → Display → Units**.
+Type numbers into the [number bar](Workspace#number-bar). Boxes accept mm or inches, depending on **Setup → Display → Units**.
 - **Arrow keys** nudge the selection by the nudge step, **Shift+arrows** by ten steps, and **Ctrl+arrows** by 0.1 mm.
 - **PageUp / PageDown** bring a shape forwards or send it backwards. Within one toolpath, shapes are cut back to front.
 

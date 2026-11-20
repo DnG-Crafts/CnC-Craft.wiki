@@ -10,7 +10,7 @@ CncCraft talks to GRBL-based controllers over USB, and has a **built-in simulato
 2. Pick its port in the list (press **⟳** to look again), or pick **Simulator**.
 3. Press **Connect**. The **Position** box shows the machine's state (Idle, Run, Hold, Alarm…), the work and machine coordinates, and the current feed and spindle speed.
 
-The baud rate and other details are in [Machine settings](Machine-Settings.md). With the simulator, **Simulator speed** (1× to 50×) runs jobs faster than real time.
+The baud rate and other details are in [Machine settings](Machine-Settings). With the simulator, **Simulator speed** (1× to 50×) runs jobs faster than real time.
 
 If the machine says **Alarm** after switching on, home it (**🏠 Home**) or press **🔓 Unlock**.
 
@@ -20,7 +20,7 @@ If the machine says **Alarm** after switching on, home it (**🏠 Home**) or pre
 
 - **Step** (0.1 to 50) and **Z step** (0.05 to 5) set how far each jog button moves. **Speed** sets the jogging speed.
 - The arrows jog X and Y (including diagonals), and **Z+ / Z-** jog up and down. **XY0** goes back to the work zero.
-- **Set X/Y zero**, **Set Z zero** and **Zero all** make the current spot the job origin. It must match the origin chosen in [Setup](Stock-and-Setup.md#job-origin).
+- **Set X/Y zero**, **Set Z zero** and **Zero all** make the current spot the job origin. It must match the origin chosen in [Setup](Stock-and-Setup#job-origin).
 - **🏠 Home** runs the homing cycle, **🔓 Unlock** clears an alarm, **Reset** soft-resets the controller, and **Raise Z** lifts to the safe height.
 - **Probe Z**: put the touch plate under the bit, attach the clip, set the **Touch plate** thickness, and press **Probe Z**. The bit lowers slowly until it touches, then Z zero is set to the top of your stock.
 

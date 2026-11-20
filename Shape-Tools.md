@@ -83,4 +83,4 @@ Set a **Radius**, then **Round** or **Chamfer** every corner of the selection. T
 | **Fit into** | Scales the other shapes to fit inside the largest one, with a margin |
 | **Dock** | Slides shapes against each other towards one side, with a gap |
 
-The rubber stamp maker is also on the Modify tab (see [Arranging](Arranging.md#rubber-stamp)).
+The rubber stamp maker is also on the Modify tab (see [Arranging](Arranging#rubber-stamp)).

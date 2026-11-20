@@ -109,10 +109,10 @@ Cuts vinyl, card, leather and thin sheet with a drag knife held in the spindle. 
 - **Swivel depth**: at those corners the knife lifts to this % of the cut and swings round the corner point, so the blade turns cleanly.
 
 ### 3D rough and 3D finish
-Carve a 3D relief. See [3D reliefs](3D-Reliefs.md).
+Carve a 3D relief. See [3D reliefs](3D-Reliefs).
 
 ### V-Carve inlay…
-Makes a matching pocket and plug. See [V-Carve inlay](V-Carve-Inlay.md).
+Makes a matching pocket and plug. See [V-Carve inlay](V-Carve-Inlay).
 
 ## Tips
 - **Order matters:** detail first, cut-outs last, and a roughing bit before a finishing bit.

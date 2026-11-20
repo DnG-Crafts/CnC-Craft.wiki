@@ -59,4 +59,4 @@ Select a bit and press **Feeds & speeds…**.
 3. Compare the suggested spindle speed, feed, plunge, depth per pass and stepover with the current values.
 4. Press **Apply to this tool**, or **Apply to the tool and its toolpaths**.
 
-The suggestions respect your machine's fastest spindle speed and feed (set in [Machine settings](Machine-Settings.md)). If the machine can't move fast enough, the spindle speed is lowered to keep the chips the right size. Treat them as a starting point and listen to the cut: squealing or fine dust means go faster or slow the spindle, and chatter means take a shallower pass.
+The suggestions respect your machine's fastest spindle speed and feed (set in [Machine settings](Machine-Settings)). If the machine can't move fast enough, the spindle speed is lowered to keep the chips the right size. Treat them as a starting point and listen to the cut: squealing or fine dust means go faster or slow the spindle, and chatter means take a shallower pass.

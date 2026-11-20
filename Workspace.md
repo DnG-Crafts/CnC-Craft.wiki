@@ -36,7 +36,7 @@ Shows and edits the selection:
 - **Snap grid / Snap objects**: snapping while drawing and moving, and the grid size.
 
 ## Tool palette (left)
-The drawing and editing tools (see [Drawing and editing](Drawing-and-Editing.md)), the combine and array buttons, and the **Round** and **Chamfer** corner buttons with their radius.
+The drawing and editing tools (see [Drawing and editing](Drawing-and-Editing)), the combine and array buttons, and the **Round** and **Chamfer** corner buttons with their radius.
 
 ## Design area
 The brown rectangle is your stock, with a grid. The red and green arrows show the job origin. Rulers run along all four edges. Toolpaths are drawn over the design in their colours, and dashed red lines are rapid moves.
@@ -48,17 +48,17 @@ The brown rectangle is your stock, with a grid. The red and green arrows show th
 ## Ribbon tabs (right)
 | Tab | What it's for |
 |---|---|
-| **Layers** | Toolpaths: add, order and set them up ([Toolpaths](Toolpaths.md)) |
-| **Move** | Jogging and zeroing the machine ([Machine control](Machine-Control.md)) |
+| **Layers** | Toolpaths: add, order and set them up ([Toolpaths](Toolpaths)) |
+| **Move** | Jogging and zeroing the machine ([Machine control](Machine-Control)) |
 | **Console** | Messages from the machine, and typing your own commands |
 | **Machine** | Connecting, position, spindle, start, pause, stop, frame, resume |
-| **Library** | The tool library ([Tool library](Tool-Library.md)) |
-| **Art** | The shape library and your art folder ([Shape library and Makers](Art-and-Makers.md)) |
+| **Library** | The tool library ([Tool library](Tool-Library)) |
+| **Art** | The shape library and your art folder ([Shape library and Makers](Art-and-Makers)) |
 | **Makers** | Generators for boxes, gears, hinges, puzzles, signs, holes and QR codes |
-| **Shape** | Live effects and the shape tools ([Shape tools](Shape-Tools.md)) |
-| **Modify** | Tools that reshape the selection ([Shape tools](Shape-Tools.md#modify-panel)) |
-| **Arrange** | The object list, nesting, tiles ([Arranging](Arranging.md)) |
-| **Setup** | Stock size, job origin, units and display ([Stock and setup](Stock-and-Setup.md)) |
+| **Shape** | Live effects and the shape tools ([Shape tools](Shape-Tools)) |
+| **Modify** | Tools that reshape the selection ([Shape tools](Shape-Tools#modify-panel)) |
+| **Arrange** | The object list, nesting, tiles ([Arranging](Arranging)) |
+| **Setup** | Stock size, job origin, units and display ([Stock and setup](Stock-and-Setup)) |
 | **History** | Every change, so you can jump back to any point |
 
 ## Status bar
