@@ -24,5 +24,11 @@ Use **Shape → Paths → Simplify** or **Modify → Smooth** on imported art. K
 ### The program file shows no icon
 Windows sometimes keeps showing an old blank icon after a rebuild. Refresh the folder, or sign out and back in, and the icon appears.
 
+### Linux: the machine's port isn't listed, or won't open
+Your user needs permission to use serial ports. On most systems, add yourself to the `dialout` group (on some it's called `uucp`), then sign out and back in. Plug the machine in before you open the port list.
+
+### macOS: "spincraft can't be opened"
+The program isn't signed. Right-click it and choose **Open**, then **Open** again. You only need to do this once.
+
 ### Where are my settings?
-`%APPDATA%\CncCraft\settings.json`. Delete it (with CncCraft closed) to go back to the starting settings.
+In `settings.json`: `%APPDATA%\SpinCraft` on Windows, `~/.config/SpinCraft` on Linux, `~/Library/Application Support/SpinCraft` on macOS. Delete it (with SpinCraft closed) to go back to the starting settings.

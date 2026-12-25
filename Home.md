@@ -1,8 +1,8 @@
-# CncCraft wiki
+# SpinCraft wiki
 
-CncCraft takes you from a drawing to a finished part on your CNC router. You draw or import a design, choose how each part is cut, preview it, check it, and then save the G-code or send it straight to the machine.
+SpinCraft takes you from a drawing to a finished part on your CNC router. You draw or import a design, choose how each part is cut, preview it, check it, and then save the G-code or send it straight to the machine.
 
-![CncCraft with the sample design and its toolpaths](images/workspace.png)
+![SpinCraft with the sample design and its toolpaths](images/workspace.png)
 
 ![The finished part in the 3D cut preview](images/preview-3d.png)
 

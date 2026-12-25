@@ -116,5 +116,5 @@ Makes a matching pocket and plug. See [V-Carve inlay](V-Carve-Inlay).
 
 ## Tips
 - **Order matters:** detail first, cut-outs last, and a roughing bit before a finishing bit.
-- **Toolpaths → Recalculate toolpaths** rebuilds everything, although CncCraft normally does this by itself as you edit.
+- **Toolpaths → Recalculate toolpaths** rebuilds everything, although SpinCraft normally does this by itself as you edit.
 - **Toolpaths → View G-code…** shows and copies the program.

@@ -1,6 +1,6 @@
 # 3D reliefs
 
-CncCraft carves 3D reliefs from a **greyscale picture** or a **3D model**.
+SpinCraft carves 3D reliefs from a **greyscale picture** or a **3D model**.
 
 ## Importing
 In **Layers**, click **Import 3D relief…** and choose:

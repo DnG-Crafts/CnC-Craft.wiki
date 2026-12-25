@@ -1,9 +1,15 @@
 # Getting started
 
 ## Installing
-Download `cnccraft.exe` from the Releases page and run it. CncCraft is a single program file: there is nothing to install and nothing else to download. Your settings, tool library and saved machines are kept in `%APPDATA%\CncCraft\settings.json`.
+SpinCraft runs on Windows, Linux and macOS. Download the program for your system from the Releases page and run it. SpinCraft is a single program file: there is nothing to install and nothing else to download.
 
-To build it yourself, install Rust (the stable toolchain) and run `cargo build --release` in the project folder. The program is built as `target/release/cnccraft.exe`.
+- **Windows:** run `spincraft.exe`.
+- **Linux:** run `spincraft`. To connect a machine over USB, your user needs permission to use serial ports. On most systems you add yourself to the `dialout` group, then sign out and back in.
+- **macOS:** the first time, right-click `spincraft` and choose **Open**, because the program isn't signed.
+
+Your settings, tool library and saved machines are kept in a `settings.json` file (see [Files and Formats](Files-and-Formats)).
+
+To build it yourself, install Rust (the stable toolchain) and run `cargo build --release` in the project folder. The program is built as `target/release/spincraft` (`spincraft.exe` on Windows).
 
 ## Your first part: a pocketed nameplate
 This walk-through makes a 150 × 60 mm plate with a pocket and cuts it out.
@@ -41,8 +47,8 @@ Toolpaths cut from the top of the list down. Use the arrow buttons under the lis
 
 ### 5. Cut
 - **To save the G-code:** choose **File → Save G-code…** (Ctrl+E).
-- **To run it from CncCraft:** open **Machine**, pick the port (or **Simulator** to rehearse) and click **Connect**. On the **Move** tab, home the machine, jog to your origin, and press **Set X/Y zero** and **Set Z zero** (or **Probe Z** with a touch plate). Back on **Machine**, use **⛶ Frame** to trace the job's outline at a safe height, then press **▶ Start**.
+- **To run it from SpinCraft:** open **Machine**, pick the port (or **Simulator** to rehearse) and click **Connect**. On the **Move** tab, home the machine, jog to your origin, and press **Set X/Y zero** and **Set Z zero** (or **Probe Z** with a touch plate). Back on **Machine**, use **⛶ Frame** to trace the job's outline at a safe height, then press **▶ Start**.
 
 <img src="images/move-tab.png" width="300" alt="Jogging and zeroing on the Move tab"> <img src="images/machine-tab.png" width="300" alt="Connecting and running on the Machine tab">
 
-Save the project with **Ctrl+S** (a `.ccraft` file), so you can come back and change anything later.
+Save the project with **Ctrl+S** (a `.scraft` file), so you can come back and change anything later.

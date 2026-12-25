@@ -1,6 +1,6 @@
 # The workspace
 
-![The CncCraft window](images/workspace.png)
+![The SpinCraft window](images/workspace.png)
 
 ```
 ┌ Menu bar ─────────────────────────────────────────────────────────────┐

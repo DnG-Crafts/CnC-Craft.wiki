@@ -1,6 +1,6 @@
 # Machine control
 
-CncCraft talks to GRBL-based controllers over USB, and has a **built-in simulator** so you can try everything without a machine.
+SpinCraft talks to GRBL-based controllers over USB, and has a **built-in simulator** so you can try everything without a machine.
 
 ## Connecting (Machine tab)
 
@@ -39,7 +39,7 @@ After a broken bit, an emergency stop or a power cut:
 1. Home the machine and set the work zero **exactly** as before. After changing a bit, zero Z for the new bit.
 2. Press **Resume from…**.
 3. Choose **Start of a toolpath**, pick a line number, or press **Where the last job stopped**. The window shows the lines around that point, and where the bit will go.
-4. Press **▶ Start from here**. CncCraft restores the units and spindle speed, starts the spindle, moves above the spot at safe height, lowers slowly to the right depth, and carries on from that line.
+4. Press **▶ Start from here**. SpinCraft restores the units and spindle speed, starts the spindle, moves above the spot at safe height, lowers slowly to the right depth, and carries on from that line.
 
 **Save as G-code…** saves the resumed program instead, so you can run it another way.
 
